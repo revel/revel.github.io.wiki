@@ -1,5 +1,5 @@
 This is stuff from IRC chat,,as notes for future includsion//
-
+```
 20:26] <xsism> here are my notes from a long time ago:
 [20:26] <xsism> - run `revel run github.com/user/apprepo`
 [20:26] <xsism>  1 set run mode (dev or prod)
@@ -20,8 +20,6 @@ This is stuff from IRC chat,,as notes for future includsion//
 [20:27] <xsism>  6 run app harness
 [20:27] <xsism>   - if file watching is enabled, create and run the harness (generate your app's `main.go`)
 [20:27] <xsism>   - else, use the harness to build the app and run it (build your app's binary)
-
-
 ===========================
 [20:39] <xsism> ah
 [20:39] <xsism> here's more relevant notes:
@@ -30,3 +28,4 @@ This is stuff from IRC chat,,as notes for future includsion//
 [20:39] <xsism> - it uses the code to generate the main.go file which contain the dynamic routes, validation keys and test suites
 [20:39] <xsism> - the generated code is created each time the app is built
 [20:39] <xsism> - if you want to take advantage of the hot code loading, you need the source in order to regenerate the dynamic routes, etc
+```
